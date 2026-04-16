@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentación Personal</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: #351e86;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    section {
+      background: white;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      color: #261466;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .gallery img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 8px;
+    }
+
+    .section img{
+        margin: auto;
+    }
+
+    footer {
+      text-align: center;
+      background: #333;
+      color: white;
+      padding: 1rem;
+    }
+
+    @media (max-width: 600px) {
+      header, section, footer {
+        padding: 10px;
+      }
+      .gallery {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+    
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hola, soy Max</h1>
+    <p>Bienvenido a mi página personal</p>
+  </header>
+
+  <div class="container">
+    <section>
+      <h2>Mis intereses</h2>
+      <p>me intersa la musica, pero principalmete la abogacia ya que es lo que voya estudiar despues de graduarme, tambien me interesan los video juegos, y cualquier tipo de juego de cartas</p>
+    </section>
+
+    <section>
+      <h2>Mis hobbies</h2>
+      <p>Disfruto de la música, los video juegos y las cartas.</p>
+      <div class="gallery">
+        <img src="monito.png" alt="Música">
+        <img src="pcgamer.webp" alt="Fútbol">
+        <img src="" alt="">
+      </div>
+    </section>
+
+    <section>
+      <h2>Expectativas para este año</h2>
+      <p>aprobar, sacar el titulo y hacer el uba 21... y tal ves conseguir plata y gastarlo en cartitas o juegos :D</p>
+    </section>
+
+    <section>
+      <h2>Lo que me gustaría hacer en este taller</h2>
+      <p>APROBAR, al menos sacar un 8 soy feliz</p>
+      <div class="gallery2">
+      <img src="gamblig2.jpg" alt="">
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Max - Presentación</p>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      alert("¡Bienvenido a mi página personal!");
+    });
+  </script>
+</body>
+</html>
